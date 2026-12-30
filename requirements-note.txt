@@ -1,0 +1,1 @@
+EmailStr validation uses email-validator; install with: pip install email-validator

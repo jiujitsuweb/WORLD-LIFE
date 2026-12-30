@@ -1,0 +1,322 @@
+[
+  {
+    "country": "Brasil",
+    "cities": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Niterói",
+      "Belo Horizonte",
+      "Brasília",
+      "Salvador",
+      "Recife",
+      "Curitiba",
+      "Manaus",
+      "Fortaleza"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Estados Unidos",
+    "cities": [
+      "Nova York",
+      "Los Angeles",
+      "Miami",
+      "Chicago",
+      "Houston",
+      "Las Vegas",
+      "Boston",
+      "Seattle",
+      "Orlando",
+      "Washington"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Inglaterra",
+    "cities": [
+      "Londres",
+      "Manchester",
+      "Liverpool",
+      "Birmingham",
+      "Oxford",
+      "Cambridge",
+      "Bristol",
+      "Leeds",
+      "York",
+      "Newcastle"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Japão",
+    "cities": [
+      "Tóquio",
+      "Osaka",
+      "Kyoto",
+      "Yokohama",
+      "Hiroshima",
+      "Nagoya",
+      "Kobe",
+      "Sapporo",
+      "Nara",
+      "Fukuoka"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "França",
+    "cities": [
+      "Paris",
+      "Marselha",
+      "Lyon",
+      "Nice",
+      "Toulouse",
+      "Bordeaux",
+      "Lille",
+      "Nantes",
+      "Estrasburgo",
+      "Cannes"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Alemanha",
+    "cities": [
+      "Berlim",
+      "Munique",
+      "Hamburgo",
+      "Frankfurt",
+      "Colônia",
+      "Stuttgart",
+      "Dresden",
+      "Leipzig",
+      "Bremen",
+      "Düsseldorf"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Itália",
+    "cities": [
+      "Roma",
+      "Milão",
+      "Veneza",
+      "Florença",
+      "Nápoles",
+      "Turim",
+      "Pisa",
+      "Verona",
+      "Bolonha",
+      "Palermo"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Espanha",
+    "cities": [
+      "Madri",
+      "Barcelona",
+      "Valência",
+      "Sevilha",
+      "Málaga",
+      "Granada",
+      "Bilbao",
+      "Córdoba",
+      "Toledo",
+      "Zaragoza"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Portugal",
+    "cities": [
+      "Lisboa",
+      "Porto",
+      "Coimbra",
+      "Braga",
+      "Faro",
+      "Évora",
+      "Aveiro",
+      "Sintra",
+      "Setúbal",
+      "Funchal"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Canadá",
+    "cities": [
+      "Toronto",
+      "Vancouver",
+      "Montreal",
+      "Ottawa",
+      "Calgary",
+      "Edmonton",
+      "Quebec",
+      "Winnipeg",
+      "Halifax",
+      "Victoria"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "México",
+    "cities": [
+      "Cidade do México",
+      "Cancún",
+      "Guadalajara",
+      "Monterrey",
+      "Puebla",
+      "Tijuana",
+      "Mérida",
+      "Oaxaca",
+      "León",
+      "Acapulco"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Argentina",
+    "cities": [
+      "Buenos Aires",
+      "Córdoba",
+      "Rosário",
+      "Mendoza",
+      "Salta",
+      "Mar del Plata",
+      "La Plata",
+      "Bariloche",
+      "Ushuaia",
+      "Tucumán"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Austrália",
+    "cities": [
+      "Sydney",
+      "Melbourne",
+      "Brisbane",
+      "Perth",
+      "Adelaide",
+      "Canberra",
+      "Darwin",
+      "Hobart",
+      "Cairns",
+      "Gold Coast"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "China",
+    "cities": [
+      "Pequim",
+      "Xangai",
+      "Shenzhen",
+      "Guangzhou",
+      "Chengdu",
+      "Wuhan",
+      "Hangzhou",
+      "Nanjing",
+      "Xi'an",
+      "Chongqing"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Coreia do Sul",
+    "cities": [
+      "Seul",
+      "Busan",
+      "Incheon",
+      "Daegu",
+      "Daejeon",
+      "Gwangju",
+      "Suwon",
+      "Ulsan",
+      "Jeju",
+      "Gyeongju"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Rússia",
+    "cities": [
+      "Moscou",
+      "São Petersburgo",
+      "Kazan",
+      "Sochi",
+      "Novosibirsk",
+      "Vladivostok",
+      "Samara",
+      "Omsk",
+      "Perm",
+      "Volgogrado"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Índia",
+    "cities": [
+      "Nova Délhi",
+      "Mumbai",
+      "Bangalore",
+      "Chennai",
+      "Hyderabad",
+      "Calcutá",
+      "Jaipur",
+      "Agra",
+      "Pune",
+      "Varanasi"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Egito",
+    "cities": [
+      "Cairo",
+      "Alexandria",
+      "Gizé",
+      "Luxor",
+      "Aswan",
+      "Hurghada",
+      "Sharm el-Sheikh",
+      "Port Said",
+      "Suez",
+      "Dahab"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "África do Sul",
+    "cities": [
+      "Cidade do Cabo",
+      "Joanesburgo",
+      "Durban",
+      "Pretória",
+      "Soweto",
+      "Gqeberha",
+      "Bloemfontein",
+      "East London",
+      "Kimberley",
+      "Polokwane"
+    ],
+    "status": "planned_content_not_built"
+  },
+  {
+    "country": "Turquia",
+    "cities": [
+      "Istambul",
+      "Ancara",
+      "Izmir",
+      "Antália",
+      "Bursa",
+      "Konya",
+      "Adana",
+      "Gaziantep",
+      "Trabzon",
+      "Bodrum"
+    ],
+    "status": "planned_content_not_built"
+  }
+]
